@@ -1,5 +1,8 @@
 # serverless-backup-sentinel
 
+[![CI](https://github.com/TicketWaveHQ/serverless-backup-sentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/TicketWaveHQ/serverless-backup-sentinel/actions/workflows/ci.yml)
+[![Licence: MIT](https://img.shields.io/badge/Licence-MIT-blue.svg)](LICENSE)
+
 A small, zero-dependency Python function that checks, from outside, that a recent backup really
 exists in S3-compatible object storage. It raises an alarm when the newest backup is too old or
 suspiciously small, when there is no backup at all, or when the storage cannot be read. Alarms go
@@ -504,4 +507,4 @@ and [CHANGELOG.md](CHANGELOG.md).
 
 MIT. See [LICENSE](LICENSE).
 
-Maintained by [TicketWave HQ](https://dacros.com/about), a UK company (Companies House 17143167).
+Made and maintained by [Jordan Gilbert](https://ticketwavehq.com/jordan) ([@eu-jordangilbert](https://github.com/eu-jordangilbert)) at [TicketWave HQ](https://ticketwavehq.com/about), a UK company (Companies House 17143167).
